@@ -18,36 +18,39 @@
 <body>
 <header>
   <h1>Política de privacidad de Rastrea</h1>
-  <p>Última actualización: 24 de noviembre de 2026</p>
+  <p>Última actualización: 4 de diciembre de 2026</p>
 </header>
 <main>
-<p>Esta política explica qué datos trata la aplicación móvil <strong>Rastrea</strong> (paquete <code>com.rastro.app</code>), para qué y qué opciones tienes. Rastrea no tiene cuentas de usuario ni servidor propio: casi todo ocurre en tu móvil.</p>
+<p>Esta política explica qué datos trata la aplicación móvil <strong>Rastrea</strong> (paquete <code>com.rastrea.app</code>), para qué y qué opciones tienes. Rastrea no tiene cuentas de usuario ni un servidor propio donde guarde tus datos: la app se conecta directamente con los servicios indicados más abajo.</p>
 
 <h2>1. Responsable</h2>
 <p>Juan Vázquez Chacón, desarrollador de Rastrea. Contacto: <a href="mailto:rastreaappoficial@gmail.com">rastreaappoficial@gmail.com</a></p>
 
 <h2>2. Datos que se guardan solo en tu dispositivo</h2>
 <ul>
-  <li><strong>Lugares guardados y guías creadas</strong>: se almacenan en el propio móvil y nunca se envían al desarrollador.</li>
+  <li><strong>Lugares guardados, guías, ajustes y cachés</strong>: se almacenan en el propio móvil y nunca se envían al desarrollador.</li>
   <li><strong>Guía con inteligencia artificial</strong>: el modelo de IA se descarga una vez desde Hugging Face y funciona dentro del móvil. Lo que le pides no sale del dispositivo.</li>
 </ul>
 
 <h2>3. Ubicación</h2>
-<p>Si das permiso, Rastrea usa la ubicación de tu móvil para mostrarte la calle de cada monumento y, durante el <em>modo paseo</em>, para avisarte cuando pasas junto a uno (también con la pantalla bloqueada si eliges permitir la ubicación "siempre"). La ubicación se procesa en el dispositivo; la app no la guarda ni la envía al desarrollador. Para convertir coordenadas en direcciones se usa el servicio de geocodificación del sistema operativo de tu móvil. Puedes retirar el permiso en cualquier momento desde los ajustes del teléfono.</p>
+<p>Si das permiso, Rastrea usa la ubicación de tu móvil para mostrarte la calle de cada monumento y, durante el <em>modo paseo</em>, para avisarte cuando pasas junto a uno (también con la pantalla bloqueada si eliges permitir la ubicación "siempre"). La ubicación no se guarda ni se envía al desarrollador. Para buscar monumentos cercanos durante un paseo se envían coordenadas aproximadas a servicios de mapas abiertos; como en cualquier conexión, esos servicios pueden ver la dirección IP. Puedes retirar el permiso en cualquier momento desde los ajustes del teléfono.</p>
 
 <h2>4. Servicios de terceros que usa la app</h2>
 <ul>
   <li><strong>Wikipedia, Wikivoyage y Wikidata</strong> (Fundación Wikimedia): al buscar una ciudad se consultan sus textos y fotos. Wikimedia recibe la búsqueda y la dirección IP como cualquier visita web. <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Política de Wikimedia</a>.</li>
-  <li><strong>OpenFreeMap</strong>: proporciona las imágenes del mapa. <a href="https://openfreemap.org">openfreemap.org</a>.</li>
-  <li><strong>ntfy.sh</strong>: solo si creas o te unes a una sala de "Guía con amigos", la lista de monumentos de la sala se intercambia a través de este servicio con un identificador aleatorio. No se envía tu nombre ni tu ubicación.</li>
+  <li><strong>OpenStreetMap, Overpass y OpenFreeMap</strong>: proporcionan datos de monumentos, horarios, precios y el mapa. Reciben la ciudad buscada o coordenadas de la zona consultada, además de la dirección IP propia de la conexión.</li>
+  <li><strong>Geocodificador de Android</strong>: se usa para mostrar la calle de un lugar. Recibe las coordenadas del lugar y puede ser proporcionado por Google Play Services.</li>
+  <li><strong>ntfy.sh</strong>: solo si creas o te unes a una sala de "Guía con amigos", la lista de monumentos, los votos, la ciudad y un identificador aleatorio de sesión se intercambian a través de este servicio. No se envía tu ubicación ni tu nombre.</li>
   <li><strong>Hugging Face</strong>: descarga del modelo de IA.</li>
+  <li><strong>Travelpayouts / Aviasales y Xotelo</strong>: al usar el comparador de vuelos y hoteles se envían los aeropuertos o ciudades de origen y destino, las fechas y el número de viajeros u ocupantes. Al abrir una web de reserva desde la app, se aplica la política de esa web; el enlace puede incluir un identificador de afiliado del desarrollador.</li>
+  <li><strong>Banco Central Europeo, mediante Frankfurter</strong>: proporciona el tipo de cambio euro/dólar. Solo recibe la dirección IP propia de la conexión.</li>
   <li><strong>Google AdMob</strong>: muestra anuncios (ver apartado 5).</li>
 </ul>
 
 <h2>5. Publicidad (Google AdMob)</h2>
 <p>Rastrea se financia con anuncios de <strong>Google AdMob</strong>. Para mostrarlos, Google puede recoger y tratar el <strong>identificador de publicidad</strong> del dispositivo, la dirección IP, información general del dispositivo y datos de interacción con los anuncios, con el fin de mostrar anuncios, medir su rendimiento y prevenir el fraude.</p>
 <ul>
-  <li>En el Espacio Económico Europeo, Reino Unido y Suiza, al abrir la app se te pide tu <strong>consentimiento</strong> antes de usar tus datos para anuncios personalizados. Puedes aceptar, rechazar o gestionar tus opciones; si rechazas, verás anuncios no personalizados.</li>
+  <li>En el Espacio Económico Europeo, Reino Unido y Suiza, al abrir la app se te pide tu <strong>consentimiento</strong> antes de usar tus datos para anuncios personalizados. Puedes aceptar, rechazar o gestionar tus opciones; si rechazas, verás anuncios no personalizados. Puedes revisar esa decisión desde la opción <strong>Privacidad de anuncios</strong> del menú de la app cuando esté disponible.</li>
   <li>Puedes restablecer o eliminar tu ID de publicidad en <em>Ajustes &gt; Google &gt; Anuncios</em> de tu Android.</li>
   <li>Más información: <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google los datos de las apps de sus partners</a> y <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</li>
 </ul>
@@ -56,7 +59,7 @@
 <p>Las notificaciones del modo paseo se generan en el propio móvil; no se usa ningún servidor de notificaciones del desarrollador.</p>
 
 <h2>7. Base legal y conservación</h2>
-<p>Los datos de ubicación se tratan con tu consentimiento (el permiso del sistema). La publicidad personalizada se basa en el consentimiento que das en la app. El desarrollador no conserva datos personales tuyos; los datos guardados en el móvil se borran al desinstalar la app.</p>
+<p>Los datos de ubicación se tratan con tu consentimiento (el permiso del sistema). La publicidad personalizada se basa en el consentimiento que das en la app. El desarrollador no conserva datos personales tuyos; los datos guardados en el móvil se borran al borrar los datos de la app o desinstalarla.</p>
 
 <h2>8. Menores</h2>
 <p>Rastrea no está dirigida a menores de 13 años y no recoge conscientemente datos de ellos.</p>
